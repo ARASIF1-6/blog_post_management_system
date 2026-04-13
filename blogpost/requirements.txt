@@ -1,0 +1,5 @@
+Django==6.0.4
+djangorestframework 
+psycopg2-binary 
+pillow 
+djangorestframework-simplejwt
